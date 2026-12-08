@@ -1,0 +1,1 @@
+Aim: To perform website maintenance by updating webpage content, correcting broken links, validating HTML and CSS, and checking accessibility and responsive behaviour across different screen sizes.
