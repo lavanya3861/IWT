@@ -1,0 +1,1 @@
+Aim: To identify and correct HTML5 and CSS3 errors using Browser Developer Tools and validate the corrected HTML and CSS code.
