@@ -1,0 +1,1 @@
+Aim: To develop a college/student portal webpage with a well-organized navigation menu, content sections, buttons, forms and feedback messages using basic UI/UX principles.
