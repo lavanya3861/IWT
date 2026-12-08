@@ -1,0 +1,1 @@
+Aim: To create a student profile webpage demonstrating CSS element, class, ID, attribute and combined selectors along with specificity and inheritance.
