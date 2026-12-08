@@ -1,0 +1,1 @@
+Aim: To develop and deploy a complete responsive website by integrating HTML5, CSS3, Bootstrap, testing, optimization and deployment techniques.
